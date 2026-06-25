@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Magdy Fawzy | Data Analyst Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Ahmed Magdy Fawzy - Data Analyst, Power BI Developer, Data Visualization Specialist based in Egyp, and Freelance Coach .">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <span class="loading-initials">AM</span>
+                <div class="loading-ring"></div>
+            </div>
+            <div class="loading-text-wrapper">
+                <span class="loading-role-text" id="loadingRoleText">Data Analyst</span>
+            </div>
+            <div class="loading-bar-container">
+                <div class="loading-bar" id="loadingBar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Elements for Glassmorphism -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="container nav-container">
+            <a href="#" class="logo">AM<span>F</span>.</a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#analytics" class="nav-link">Analytics</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon dark-icon"></i>
+                    <i class="fa-solid fa-sun light-icon" style="display:none;"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <span class="greeting">👋 Welcome, I'm</span>
+                    <h1 class="name">Ahmed Magdy Fawzy</h1>
+                    <h2 class="role">
+                        <span class="typing-text">Data Analyst</span>
+                    </h2>
+                    <p class="hero-title-sub">Data Analyst | Power BI Developer | Freelance Coach</p>
+                    <p class="summary">
+                        Transforming raw data into actionable insights through data analysis, business intelligence, and interactive dashboards.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">View Projects <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                        <a href="assets/resume.pdf" download class="btn btn-outline">Download CV <i
+                                class="fa-solid fa-download"></i></a>
+                        <a href="#contact" class="btn btn-outline">Contact Me <i
+                                class="fa-solid fa-envelope"></i></a>
+                        <a href="#contact" class="btn btn-accent">Hire Me <i
+                                class="fa-solid fa-briefcase"></i></a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/ahmedmagdyfawzy" target="_blank" aria-label="LinkedIn"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="mailto:AhmedMagdyFawzy1@gmail.com" aria-label="Email"><i
+                                class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image reveal right">
+                    <div class="img-wrapper profile-slider-wrapper">
+                        <div class="rotating-border"></div>
+                        <div class="slider-inner">
+                            <img src="assets/profile-1.jpg" alt="Ahmed Magdy Fawzy"
+                                class="profile-photo slider-img active">
+                            <img src="assets/profile-2.jpg" alt="Ahmed Magdy Fawzy" class="profile-photo slider-img">
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-1">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        <span>Power BI Pro</span>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fa-solid fa-database"></i>
+                        <span>SQL Expert</span>
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Data Analyst</span>
+                    </div>
+                    <div class="floating-badge badge-4">
+                        <i class="fa-solid fa-table"></i>
+                        <span>Excel Pro</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">About <span>Me</span></h2>
+                <div class="about-content reveal">
+                    <div class="glass-card about-card">
+                        <div class="about-header">
+                            <p>I am Ahmed Magdy Fawzy, a Data Analyst and Freelance Coach @ DEPI with experience in
+                                Power BI, Tableau, Excel, SQL, and Python. I specialize in transforming raw data into
+                                actionable insights through data cleaning, analysis, modeling, and interactive
+                                dashboards. I have worked on projects involving sales performance, customer behavior,
+                                and demographic analysis. As a Trainer and Data Analysis Head at GDG on Campus Assiut, I combine
+                                technical expertise with strong communication and leadership skills to deliver reliable,
+                                data-driven solutions.</p>
+                        </div>
+
+                        <div class="about-grid">
+                            <div class="about-box">
+                                <i class="fa-solid fa-laptop-code"></i>
+                                <h3>Specialties</h3>
+                                <ul>
+                                    <li>Data Cleaning & Analysis</li>
+                                    <li>Data Visualization & Dashboards</li>
+                                    <li>Statistical Analysis</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Current Roles -->
+                        <h3 class="roles-title">Current Roles</h3>
+                        <div class="roles-container">
+                            <div class="role-card">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                                <h4>Freelance Coach</h4>
+                                <span>DEPI</span>
+                            </div>
+                            <div class="role-card">
+                                <i class="fa-solid fa-users-gear"></i>
+                                <h4>Data Analysis Head</h4>
+                                <span>GDG on Campus Assiut</span>
+                            </div>
+                            <div class="role-card">
+                                <i class="fa-solid fa-chart-line"></i>
+                                <h4>Freelance Data Analyst</h4>
+                                <span>Independent</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Analytics About Me -->
+        <section id="analytics" class="analytics section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">📈 Interactive Analytics <span>About Me</span></h2>
+                <p class="analytics-subtitle reveal">My profile presented as a Power BI-inspired dashboard</p>
+                <div class="analytics-dashboard reveal">
+                    <div class="analytics-kpi glass-card">
+                        <div class="kpi-icon-wrap"><i class="fa-solid fa-diagram-project"></i></div>
+                        <div class="kpi-value" data-target="7" data-suffix="+">0</div>
+                        <h4 class="kpi-title">Projects Completed</h4>
+                        <p class="kpi-desc">End-to-end data analysis projects with interactive dashboards</p>
+                    </div>
+                    <div class="analytics-kpi glass-card">
+                        <div class="kpi-icon-wrap"><i class="fa-solid fa-award"></i></div>
+                        <div class="kpi-value" data-target="8" data-suffix="+">0</div>
+                        <h4 class="kpi-title">Professional Certifications</h4>
+                        <p class="kpi-desc">Certified in Python, SQL, R, Power BI, Excel & more</p>
+                    </div>
+                    <div class="analytics-kpi glass-card">
+                        <div class="kpi-icon-wrap"><i class="fa-solid fa-microchip"></i></div>
+                        <div class="kpi-value" data-target="11" data-suffix="+">0</div>
+                        <h4 class="kpi-title">Technologies Mastered</h4>
+                        <p class="kpi-desc">Power BI, Tableau, Excel, SQL, Python, R, DAX & more</p>
+                    </div>
+                    <div class="analytics-kpi glass-card">
+                        <div class="kpi-icon-wrap"><i class="fa-solid fa-people-group"></i></div>
+                        <div class="kpi-value" data-target="3" data-suffix="">0</div>
+                        <h4 class="kpi-title">Leadership Roles</h4>
+                        <p class="kpi-desc">Coach @ DEPI, Data Analysis Head @ GDG, Freelance Analyst</p>
+                    </div>
+                    <div class="analytics-kpi glass-card">
+                        <div class="kpi-icon-wrap"><i class="fa-brands fa-linkedin"></i></div>
+                        <div class="kpi-value" data-target="5000" data-suffix="+">0</div>
+                        <h4 class="kpi-title">LinkedIn Followers</h4>
+                        <p class="kpi-desc">Growing community of data professionals and learners</p>
+                    </div>
+                    <div class="analytics-kpi glass-card">
+                        <div class="kpi-icon-wrap"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="kpi-value" data-target="3" data-suffix="+">0</div>
+                        <h4 class="kpi-title">Current Roles</h4>
+                        <p class="kpi-desc">Actively contributing across coaching, leadership & freelancing</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">My <span>Services</span></h2>
+                <div class="services-grid">
+                    <div class="glass-card service-card reveal">
+                        <div class="icon-wrapper"><i class="fa-solid fa-broom"></i></div>
+                        <h3>Data Cleaning & Prep</h3>
+                        <p>Transforming messy, raw data into structured, clean datasets ready for analysis using Power
+                            Query, Python, and SQL.</p>
+                    </div>
+                    <div class="glass-card service-card reveal">
+                        <div class="icon-wrapper"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Data Analysis & Reporting</h3>
+                        <p>Conducting deep-dive exploratory data analysis (EDA) to extract meaningful business metrics
+                            and KPI reports.</p>
+                    </div>
+                    <div class="glass-card service-card reveal">
+                        <div class="icon-wrapper"><i class="fa-solid fa-chart-column"></i></div>
+                        <h3>Data Visualization</h3>
+                        <p>Designing interactive, user-friendly dashboards in Power BI and Tableau that tell a
+                            compelling story.</p>
+                    </div>
+                    <div class="glass-card service-card reveal">
+                        <div class="icon-wrapper"><i class="fa-solid fa-square-poll-vertical"></i></div>
+                        <h3>Statistical Analysis</h3>
+                        <p>Applying statistical methods using Python and R to validate hypotheses and build predictive
+                            models.</p>
+                    </div>
+                    <div class="glass-card service-card reveal">
+                        <div class="icon-wrapper"><i class="fa-solid fa-people-group"></i></div>
+                        <h3>Consulting & Guidance</h3>
+                        <p>Providing expert advice, coaching, and strategic direction on data-driven decision-making and
+                            tool adoption.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">My <span>Skills</span></h2>
+                <div class="skills-container reveal">
+                    <div class="glass-card skills-card">
+                        <h3 class="skills-title"><i class="fa-solid fa-code"></i> Technical Skills</h3>
+                        <div class="skills-tags">
+                            <span class="tag">Power BI</span>
+                            <span class="tag">Tableau</span>
+                            <span class="tag">Excel</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">R</span>
+                            <span class="tag">Power Query</span>
+                            <span class="tag">DAX</span>
+                            <span class="tag">Data Modeling</span>
+                            <span class="tag">Data Cleaning</span>
+                            <span class="tag">Statistical Analysis</span>
+                        </div>
+                    </div>
+                    <div class="glass-card skills-card">
+                        <h3 class="skills-title"><i class="fa-solid fa-users"></i> Soft Skills</h3>
+                        <div class="skills-tags soft-skills">
+                            <span class="tag">Communication</span>
+                            <span class="tag">Presentation</span>
+                            <span class="tag">Team Collaboration</span>
+                            <span class="tag">Leadership</span>
+                            <span class="tag">Critical Thinking</span>
+                            <span class="tag">Analytical Thinking</span>
+                            <span class="tag">Time Management</span>
+                            <span class="tag">Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+                    <div class="glass-card project-card reveal">
+                        <div class="project-img placeholder">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Sales Performance & Insights</h3>
+                            <p>Interactive Power BI dashboard analyzing sales performance, revenue trends, product
+                                performance, and returns.</p>
+                            <div class="tech-stack">
+                                <span>Power BI</span>
+                                <span>DAX</span>
+                                <span>Power Query</span>
+                                <span>Excel</span>
+                            </div>
+                            <ul class="highlights">
+                                <li>Customer Segmentation</li>
+                                <li>Revenue & Return Analysis</li>
+                                <li>Executive Dashboard</li>
+                            </ul>
+                            <a href="https://drive.google.com/file/d/1YcN5ncEzTCJo2Omqjt9jGPMZft5qNGTl/view?usp=sharing"
+                                class="btn btn-sm" target="_blank">Live Demo <i
+                                    class="fa-solid fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="glass-card project-card reveal">
+                        <div class="project-img placeholder">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Analyzing Lifestyle Health Behaviors</h3>
+                            <p>Interactive dashboard exploring smoking and drinking habits and their relationships with
+                                demographic, physical, and psychological factors.</p>
+                            <div class="tech-stack">
+                                <span>Power BI</span>
+                                <span>Power Query</span>
+                                <span>Excel</span>
+                                <span>Data Cleaning</span>
+                            </div>
+                            <ul class="highlights">
+                                <li>Heavy Smokers & Starting Age</li>
+                                <li>Drinking Habits & BMI</li>
+                                <li>Mental Health Impact Assessment</li>
+                            </ul>
+                            <a href="https://drive.google.com/file/d/1OEba1MbRRJUgYKkR_CH-C62pL7MvcFNp/view?usp=sharing"
+                                class="btn btn-sm" target="_blank">Live Demo <i
+                                    class="fa-solid fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="glass-card project-card reveal">
+                        <div class="project-img placeholder">
+                            <i class="fa-solid fa-satellite-dish"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Telecom Customer Analysis</h3>
+                            <p>Analyzed telecom customer data to identify churn patterns and extract revenue insights
+                                for retention strategies.</p>
+                            <div class="tech-stack">
+                                <span>Power BI</span>
+                                <span>Excel</span>
+                                <span>Power Query</span>
+                            </div>
+                            <ul class="highlights">
+                                <li>Churn Analysis</li>
+                                <li>Revenue Analysis</li>
+                                <li>Contract Comparison</li>
+                            </ul>
+                            <a href="https://drive.google.com/file/d/1ayesErajOgkloY7pkLjscJgOEKypuhj7/view?usp=sharing"
+                                class="btn btn-sm" target="_blank">Live Demo <i
+                                    class="fa-solid fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="glass-card project-card reveal">
+                        <div class="project-img placeholder">
+                            <i class="fa-solid fa-train"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>UK Rail Sales Analysis</h3>
+                            <p>Built a Tableau dashboard analyzing train ticket sales, station operational performance,
+                                and delay patterns.</p>
+                            <div class="tech-stack">
+                                <span>Tableau</span>
+                                <span>Excel</span>
+                                <span>Power Query</span>
+                            </div>
+                            <ul class="highlights">
+                                <li>Station Performance</li>
+                                <li>Delay Analysis</li>
+                                <li>Ticket Type Analysis</li>
+                            </ul>
+                            <a href="https://public.tableau.com/views/TableauDashboardLayoutTemplate_17605457566500/RailwayDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link"
+                                class="btn btn-sm" target="_blank">Live Demo <i
+                                    class="fa-solid fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="glass-card project-card reveal">
+                        <div class="project-img placeholder">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Supermarket Sales EDA</h3>
+                            <p>Performed complete data processing, cleaning, analysis, and visualization of supermarket
+                                sales using Python.</p>
+                            <div class="tech-stack">
+                                <span>Python</span>
+                                <span>Pandas</span>
+                                <span>NumPy</span>
+                                <span>Matplotlib</span>
+                            </div>
+                            <ul class="highlights">
+                                <li>Data Cleaning & EDA</li>
+                                <li>Customer Behavior Analysis</li>
+                                <li>Sales Trends</li>
+                            </ul>
+                            <a href="https://colab.research.google.com/drive/1f1gGCIKvTTEKc3_A3_EwxA2a9ffMscEI#scrollTo=_9zGjkDlGL2x"
+                                class="btn btn-sm" target="_blank">View Code <i class="fa-brands fa-google"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="glass-card project-card reveal">
+                        <div class="project-img placeholder">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Olist Sales Dashboard</h3>
+                            <p>Comprehensive interactive dashboard designed to analyze the performance of the 'Olist'
+                                e-commerce store, extracting strategic insights on sales and logistics.</p>
+                            <div class="tech-stack">
+                                <span>Power BI</span>
+                                <span>Excel</span>
+                                <span>Data Visualization</span>
+                            </div>
+                            <ul class="highlights">
+                                <li>15.84M Sales & 96K+ Customers</li>
+                                <li>Delivery & Freight Optimization</li>
+                                <li>Payment & Satisfaction Trends</li>
+                            </ul>
+                            <a href="https://drive.google.com/file/d/17QxCgIizEPGuCocOYt0rWsbrvB5glznj/view?usp=sharing"
+                                class="btn btn-sm" target="_blank">Live Demo <i
+                                    class="fa-solid fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Project 7 -->
+                    <div class="glass-card project-card reveal">
+                        <div class="project-img placeholder">
+                            <i class="fa-solid fa-pizza-slice"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3>Pizza Sales Dashboard</h3>
+                            <p>Interactive dashboard analyzing a pizza restaurant's sales, providing strategic insights
+                                into sales performance and customer purchasing behavior.</p>
+                            <div class="tech-stack">
+                                <span>Power BI</span>
+                                <span>Data Analysis</span>
+                                <span>Excel</span>
+                            </div>
+                            <ul class="highlights">
+                                <li>626K Sales & 33K Orders</li>
+                                <li>Size & Category Preferences</li>
+                                <li>Peak Demand Analysis</li>
+                            </ul>
+                            <a href="https://drive.google.com/file/d/1T5ZCeah-J0-zXV8K99vpwxVtcBn_V2wj/view?usp=sharing"
+                                class="btn btn-sm" target="_blank">Live Demo <i
+                                    class="fa-solid fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="achievements section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">🏆 My <span>Achievements</span></h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card glass-card reveal">
+                        <div class="achievement-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+                        <h3>Freelance Coach @ DEPI</h3>
+                        <p>Coaching and mentoring aspiring data analysts in the Digital Egypt Pioneers Initiative program.</p>
+                        <div class="achievement-glow"></div>
+                    </div>
+                    <div class="achievement-card glass-card reveal">
+                        <div class="achievement-icon"><i class="fa-solid fa-users-gear"></i></div>
+                        <h3>Data Analysis Head @ GDG on Campus Assiut</h3>
+                        <p>Leading technical events and guiding students in Google Developer Groups community.</p>
+                        <div class="achievement-glow"></div>
+                    </div>
+                    <div class="achievement-card glass-card reveal">
+                        <div class="achievement-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <h3>Multiple Professional Certifications</h3>
+                        <p>Certified in Python, SQL, R, Power BI, Excel from DataCamp, Qafza Tech & DEPI.</p>
+                        <div class="achievement-glow"></div>
+                    </div>
+                    <div class="achievement-card glass-card reveal">
+                        <div class="achievement-icon"><i class="fa-solid fa-chart-column"></i></div>
+                        <h3>Power BI, Tableau, Python, SQL & Excel Projects</h3>
+                        <p>Built comprehensive dashboards and performed data analysis across multiple domains.</p>
+                        <div class="achievement-glow"></div>
+                    </div>
+                    <div class="achievement-card glass-card reveal">
+                        <div class="achievement-icon"><i class="fa-brands fa-linkedin"></i></div>
+                        <h3>5,000+ LinkedIn Followers</h3>
+                        <p>Building a strong professional community sharing data insights and career growth.</p>
+                        <div class="achievement-glow"></div>
+                    </div>
+                    <div class="achievement-card glass-card reveal">
+                        <div class="achievement-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Freelance Data Analyst</h3>
+                        <p>Delivering end-to-end data solutions for clients on platforms like Khamsat with 5-star reviews.</p>
+                        <div class="achievement-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials section-padding">
+            <div class="container">
+                <div class="section-header-group reveal">
+                    <h2 class="section-title">My <span>Testimonials</span></h2>
+                    <p class="section-subtitle">"Feedback and recommendations from colleagues, students, mentors, and
+                        professionals I've had the pleasure of working with."</p>
+                </div>
+
+                <div class="testimonials-carousel-wrapper reveal">
+                    <!-- Carousel Track -->
+                    <div class="testi-carousel" id="testiCarousel">
+                        <div class="testi-track" id="testiTrack">
+
+                            <!-- Testimonial Card 1 -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card" onclick="openTestiModal('assets/testimonial-1.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-1.png" alt="Testimonial - Student Feedback 1"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">DEPI Coaching — Student Feedback</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 2 -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card" onclick="openTestiModal('assets/testimonial-2.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-2.png" alt="Testimonial - Student Feedback 2"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">DEPI Coaching — Student Feedback</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 3 -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card" onclick="openTestiModal('assets/testimonial-3.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-3.png" alt="Testimonial - Student Feedback 3"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">DEPI Coaching — Student Feedback</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 4 -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card" onclick="openTestiModal('assets/testimonial-4.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-4.png" alt="Testimonial - Student Feedback 4"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">DEPI Coaching — Student Feedback</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 5 -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card" onclick="openTestiModal('assets/testimonial-5.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-5.png" alt="Testimonial - Student Feedback 5"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">DEPI Coaching — Areas for Improvement</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 6 -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card" onclick="openTestiModal('assets/testimonial-6.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-6.png" alt="Testimonial - Open Feedback 1"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">DEPI Coaching — Open Feedback</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 7 -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card" onclick="openTestiModal('assets/testimonial-7.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-7.png" alt="Testimonial - Areas for Improvement 2"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">DEPI Coaching — Areas for Improvement</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 8 -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card" onclick="openTestiModal('assets/testimonial-8.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-8.png" alt="Testimonial - Open Feedback 2"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">DEPI Coaching — Open Feedback</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 9 -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card" onclick="openTestiModal('assets/testimonial-9.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-9.png" alt="Testimonial - Open Feedback 3"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">DEPI Coaching — Open Feedback</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 10 — LinkedIn: Amir Mohamed (part 1) -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-10.jpg')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-10.jpg"
+                                            alt="LinkedIn recommendation from Amir Mohamed" loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-brands fa-linkedin testi-star-icon" style="color:#0a66c2;"></i>
+                                        <span class="testi-label">Amir Mohamed — LinkedIn Post</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 11 — LinkedIn: Amir Mohamed (part 2) -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-11.jpg')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-11.jpg"
+                                            alt="LinkedIn post from Amir Mohamed - Congratulations" loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-brands fa-linkedin testi-star-icon" style="color:#0a66c2;"></i>
+                                        <span class="testi-label">Amir Mohamed — LinkedIn Post</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 12 — LinkedIn: Mohamed Ramadan -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-12.jpg')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-12.jpg"
+                                            alt="LinkedIn recommendation from Mohamed Ramadan" loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-brands fa-linkedin testi-star-icon" style="color:#0a66c2;"></i>
+                                        <span class="testi-label">Mohamed Ramadan — LinkedIn Post</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 13 — Khamsat 5-Star Review -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-13.png')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-13.png" alt="Khamsat 5-star rating review"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-solid fa-star testi-star-icon"></i>
+                                        <span class="testi-label">Khamsat — 5-Star Client Review</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 14 — LinkedIn: Kareem Suror -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-14.jpg')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-14.jpg" alt="LinkedIn post from Kareem Suror"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-brands fa-linkedin testi-star-icon" style="color:#0a66c2;"></i>
+                                        <span class="testi-label">Kareem Suror — LinkedIn Post</span>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <!-- Testimonial Card 16 — LinkedIn: Haroon Hamdy -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-16.jpg')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-16.jpg" alt="LinkedIn post from Haroon Hamdy"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-brands fa-linkedin testi-star-icon" style="color:#0a66c2;"></i>
+                                        <span class="testi-label">Haroon Hamdy — LinkedIn Post</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 17 — Coaching Story Comment -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-17.jpg')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-17.jpg" alt="Student coaching story testimonial"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-brands fa-linkedin testi-star-icon" style="color:#0a66c2;"></i>
+                                        <span class="testi-label">DEPI Student — Coaching Story</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 18 — LinkedIn: Ahmed Misbah Abbas -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-18.jpg')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-18.jpg" alt="LinkedIn post from Ahmed Misbah Abbas"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-brands fa-linkedin testi-star-icon" style="color:#0a66c2;"></i>
+                                        <span class="testi-label">Ahmed Misbah Abbas — LinkedIn Post</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 19 — LinkedIn: Mohamed Attia -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-19.jpg')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-19.jpg" alt="LinkedIn post from Mohamed Attia"
+                                            loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-brands fa-linkedin testi-star-icon" style="color:#0a66c2;"></i>
+                                        <span class="testi-label">Mohamed Attia — LinkedIn Post</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Card 20 — LinkedIn: Rania Hamada Ibrahim -->
+                            <div class="testi-slide">
+                                <div class="testi-card glass-card"
+                                    onclick="openTestiModal('assets/testimonial-20.jpg')">
+                                    <div class="testi-img-wrapper">
+                                        <img src="assets/testimonial-20.jpg"
+                                            alt="LinkedIn post from Rania Hamada Ibrahim" loading="lazy">
+                                        <div class="testi-img-overlay">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                            <span>View Full</span>
+                                        </div>
+                                    </div>
+                                    <div class="testi-card-footer">
+                                        <i class="fa-brands fa-linkedin testi-star-icon" style="color:#0a66c2;"></i>
+                                        <span class="testi-label">Rania Hamada Ibrahim — LinkedIn Post</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div><!-- /.testi-track -->
+                    </div><!-- /.testi-carousel -->
+
+                    <!-- Navigation Buttons -->
+                    <button class="testi-nav-btn testi-prev" id="testiPrev" aria-label="Previous testimonial">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <button class="testi-nav-btn testi-next" id="testiNext" aria-label="Next testimonial">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                    <!-- Dots -->
+                    <div class="testi-dots" id="testiDots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Gallery Section -->
+        <section id="certifications" class="certifications section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">My <span>Certifications</span></h2>
+                <div class="cert-gallery">
+
+                    <div class="cert-card reveal" onclick="openModal('assets/cert-python.jpg')">
+                        <div class="cert-img-wrapper">
+                            <img src="assets/cert-python.jpg" alt="Introduction to Python" loading="lazy">
+                            <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Introduction to Python</h3>
+                            <p>DataCamp</p>
+                            <span class="cert-date">May 12, 2025</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card reveal" onclick="openModal('assets/cert-r.jpg')">
+                        <div class="cert-img-wrapper">
+                            <img src="assets/cert-r.jpg" alt="Introduction to R" loading="lazy">
+                            <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Introduction to R</h3>
+                            <p>DataCamp</p>
+                            <span class="cert-date">May 01, 2025</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card reveal" onclick="openModal('assets/cert-sql.jpg')">
+                        <div class="cert-img-wrapper">
+                            <img src="assets/cert-sql.jpg" alt="Introduction to SQL" loading="lazy">
+                            <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Introduction to SQL</h3>
+                            <p>DataCamp</p>
+                            <span class="cert-date">May 05, 2025</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card reveal" onclick="openModal('assets/media__1781192821714.jpg')">
+                        <div class="cert-img-wrapper">
+                            <img src="assets/media__1781192821714.jpg" alt="Introduction to Excel" loading="lazy">
+                            <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Introduction to Excel</h3>
+                            <p>DataCamp</p>
+                            <span class="cert-date">Jan 11, 2026</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card reveal" onclick="openModal('assets/media__1781192821714.png')">
+                        <div class="cert-img-wrapper">
+                            <img src="assets/media__1781192821714.png" alt="Introduction to Power BI" loading="lazy">
+                            <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Introduction to Power BI</h3>
+                            <p>DataCamp</p>
+                            <span class="cert-date">Jul 20, 2025</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card reveal" onclick="openModal('assets/media__1781192821837.png')">
+                        <div class="cert-img-wrapper">
+                            <img src="assets/media__1781192821837.png" alt="Power BI with AI" loading="lazy">
+                            <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Power BI with AI</h3>
+                            <p>Qafza Tech</p>
+                            <span class="cert-date">Jan 14, 2026</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card reveal" onclick="openModal('assets/media__1781192821871.jpg')">
+                        <div class="cert-img-wrapper">
+                            <img src="assets/media__1781192821871.jpg" alt="Data Visualization in Power BI"
+                                loading="lazy">
+                            <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Data Visualization in Power BI</h3>
+                            <p>DataCamp</p>
+                            <span class="cert-date">Feb 03, 2026</span>
+                        </div>
+                    </div>
+
+                    <div class="cert-card reveal" onclick="openModal('assets/media__1781192821883.jpg')">
+                        <div class="cert-img-wrapper">
+                            <img src="assets/media__1781192821883.jpg" alt="Digital Egypt Pioneers Program"
+                                loading="lazy">
+                            <div class="cert-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> View Certificate
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Data Analyst Specialist</h3>
+                            <p>DEPI - MCIT</p>
+                            <span class="cert-date">Dec 2025</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">My <span>Experience</span></h2>
+                <div class="exp-timeline">
+                    <div class="exp-timeline-line"></div>
+
+                    <!-- Experience 1 — Left -->
+                    <div class="exp-item exp-left reveal">
+                        <div class="exp-card glass-card">
+                            <div class="exp-icon-wrap">
+                                <i class="fa-solid fa-chalkboard-user"></i>
+                            </div>
+                            <div class="exp-card-header">
+                                <h3>Freelance Coach</h3>
+                                <span class="exp-company"><i class="fa-solid fa-building"></i> DEPI — Digital Egypt Pioneers Initiative</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Deliver data analysis training</li>
+                                <li>Mentor students in Power BI, SQL, Excel, and Python</li>
+                                <li>Help learners build real-world projects</li>
+                            </ul>
+                        </div>
+                        <div class="exp-dot"></div>
+                    </div>
+
+                    <!-- Experience 2 — Right -->
+                    <div class="exp-item exp-right reveal">
+                        <div class="exp-card glass-card">
+                            <div class="exp-icon-wrap">
+                                <i class="fa-solid fa-users-gear"></i>
+                            </div>
+                            <div class="exp-card-header">
+                                <h3>Data Analysis Head</h3>
+                                <span class="exp-company"><i class="fa-solid fa-building"></i> GDG on Campus — Assiut University</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Lead the Data Analysis team</li>
+                                <li>Organize workshops and technical sessions</li>
+                                <li>Mentor members and manage technical activities</li>
+                            </ul>
+                        </div>
+                        <div class="exp-dot"></div>
+                    </div>
+
+                    <!-- Experience 3 — Left -->
+                    <div class="exp-item exp-left reveal">
+                        <div class="exp-card glass-card">
+                            <div class="exp-icon-wrap">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <div class="exp-card-header">
+                                <h3>Freelance Data Analyst</h3>
+                                <span class="exp-company"><i class="fa-solid fa-briefcase"></i> Independent — Khamsat &amp; Direct Clients</span>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Build interactive dashboards</li>
+                                <li>Clean and transform data</li>
+                                <li>Create business reports and visualizations</li>
+                                <li>Deliver data-driven insights for clients</li>
+                            </ul>
+                        </div>
+                        <div class="exp-dot"></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <h2 class="section-title reveal">Get In <span>Touch</span></h2>
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h3>Let's talk about your next project</h3>
+                        <p>I'm currently available for freelance work, consulting, and full-time opportunities. Reach
+                            out if you want to turn your data into insights.</p>
+
+                        <div class="info-items">
+                            <div class="info-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:AhmedMagdyFawzy1@gmail.com">AhmedMagdyFawzy1@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <a href="tel:+201008303911">+20 100 830 3911</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-brands fa-linkedin"></i>
+                                <div>
+                                    <h4>LinkedIn</h4>
+                                    <a href="https://www.linkedin.com/in/ahmedmagdyfawzy" target="_blank">Ahmed Magdy
+                                        Fawzy</a>
+                                </div>
+                            </div>
+                            <div class="info-item mt-3">
+                                <a href="assets/resume.pdf" download class="btn btn-primary">Download Resume <i
+                                        class="fa-solid fa-download"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-form-card reveal right">
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" placeholder="Data Analysis Project" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" placeholder="Tell me about your project..."
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Send Message <i
+                                    class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Certificate Modal / Lightbox -->
+    <div id="certModal" class="modal">
+        <span class="close-modal" id="closeCertModal">&times;</span>
+        <img class="modal-content" id="certModalImg">
+    </div>
+
+    <!-- Testimonials Lightbox -->
+    <div id="testiModal" class="modal testi-modal">
+        <button class="testi-modal-close" id="closeTestiModal" aria-label="Close">&times;</button>
+        <div class="testi-modal-body">
+            <div class="testi-modal-img-container" id="testiModalImgContainer">
+                <img id="testiModalImg" src="" alt="Testimonial full view">
+            </div>
+            <div class="testi-modal-controls">
+                <button class="testi-zoom-btn" id="testiZoomIn" title="Zoom In"><i
+                        class="fa-solid fa-magnifying-glass-plus"></i></button>
+                <button class="testi-zoom-btn" id="testiZoomOut" title="Zoom Out"><i
+                        class="fa-solid fa-magnifying-glass-minus"></i></button>
+                <button class="testi-zoom-btn" id="testiZoomReset" title="Reset"><i
+                        class="fa-solid fa-arrows-rotate"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer" class="premium-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Footer Brand -->
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo-link">AM<span>F</span>.</a>
+                    <h3>Ahmed Magdy Fawzy</h3>
+                    <p>Data Analyst | Power BI Developer</p>
+                </div>
+                <!-- Quick Links -->
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#certifications">Certifications</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Social Links -->
+                <div class="footer-links-col">
+                    <h4>Social Links</h4>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/ahmedmagdyfawzy" target="_blank"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+                        <li><a href="mailto:AhmedMagdyFawzy1@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a></li>
+                        <li><a href="tel:+201008303911"><i class="fa-solid fa-phone"></i> Phone</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ahmed Magdy Fawzy. All Rights Reserved.</p>
+                <p class="footer-love">Built with ❤️ by Ahmed Magdy Fawzy</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
