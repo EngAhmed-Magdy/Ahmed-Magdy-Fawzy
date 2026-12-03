@@ -342,8 +342,8 @@ header.scrolled {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    padding-top: 80px;
-    /* Offset for header */
+    padding: 125px 0 60px;
+    /* Clear offset for fixed header + breathing room */
 }
 
 .hero-container {
