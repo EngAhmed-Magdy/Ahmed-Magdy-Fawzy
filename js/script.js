@@ -13,11 +13,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (loadingScreen) {
         const loadingRoles = [
-            'Data Analyst',
-            'Power BI Developer',
-            'Freelance Coach',
-            'Data Visualization Specialist',
-            'Interactive Dashboard Designer'
+            'Data Analyst & BI Developer',
+            'Freelance Coach @ NTI – Eyouth',
+            'Co-Founder @ KAMA AI Solutions',
+            'Soft Skills & Freelance Instructor @ DEPI',
+            'Top 5 BI & Data Viz Creator in Egypt'
         ];
         let loadingRoleIndex = 0;
         let loadProgress = 0;
@@ -116,18 +116,29 @@ document.addEventListener('DOMContentLoaded', () => {
             header.classList.remove('scrolled');
         }
 
-        // Active Link Highlighting
+        // Active Link Highlighting with mapping to the 8 top nav items
         let current = '';
         sections.forEach(section => {
             const sectionTop = section.offsetTop;
-            if (pageYOffset >= (sectionTop - 150)) {
+            if (window.pageYOffset >= (sectionTop - 180)) {
                 current = section.getAttribute('id');
             }
         });
 
+        const navSectionMap = {
+            'services': 'analytics',
+            'skills': 'analytics',
+            'achievements': 'analytics',
+            'testimonials': 'freelance',
+            'certifications': 'experience',
+            'education': 'experience'
+        };
+
+        const activeNavId = navSectionMap[current] || current;
+
         navLinks.forEach(link => {
             link.classList.remove('active');
-            if (link.getAttribute('href').includes(current)) {
+            if (activeNavId && link.getAttribute('href') === `#${activeNavId}`) {
                 link.classList.add('active');
             }
         });
@@ -152,7 +163,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Typing Effect ---
     const typingText = document.querySelector('.typing-text');
-    const roles = ['Data Analyst', 'Power BI Developer', 'Data Visualization Specialist', 'Freelance Coach'];
+    const roles = [
+        'Data Analyst & BI Developer',
+        'Freelance Coach @ NTI – Eyouth',
+        'Co-Founder @ KAMA AI Solutions',
+        'Soft Skills & Freelance Instructor @ DEPI',
+        'Top 5 BI & Data Viz Creator in Egypt'
+    ];
     let roleIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
@@ -188,7 +205,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // =========================================
     // --- Animated Counters ---
     // =========================================
-    function animateCounter(element, target, suffix = '', duration = 2000) {
+    function animateCounter(element, target, suffix = '', duration = 2000, prefix = '') {
         let start = 0;
         const startTime = performance.now();
 
@@ -200,7 +217,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const eased = 1 - Math.pow(1 - progress, 3);
             const current = Math.round(eased * target);
 
-            element.textContent = current.toLocaleString() + suffix;
+            element.textContent = prefix + current.toLocaleString() + suffix;
 
             if (progress < 1) {
                 requestAnimationFrame(update);
@@ -218,8 +235,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 entry.target.dataset.animated = 'true';
                 const target = parseInt(entry.target.dataset.target) || 0;
                 const suffix = entry.target.dataset.suffix || '';
+                const prefix = entry.target.dataset.prefix || '';
                 const duration = target > 100 ? 2500 : 1500;
-                animateCounter(entry.target, target, suffix, duration);
+                animateCounter(entry.target, target, suffix, duration, prefix);
             }
         });
     }, { threshold: 0.3 });
